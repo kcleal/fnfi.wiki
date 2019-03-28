@@ -1,1 +1,1 @@
-Welcome to the fufi wiki!
+Welcome to the fnfi wiki
